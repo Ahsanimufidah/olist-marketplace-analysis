@@ -1,0 +1,31 @@
+# Mac system files
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+*.env
+.env.*
+secrets/
+credentials/
+*.key
+*.pem
+
+# Database connection files
+database_url.txt
+connection_string.txt
+
+# Raw and exported data files excluded due to size
+data/raw/*.csv
+data/tableau_exports/*.csv
+
+# Large compressed files
+*.zip
+*.tar
+*.gz
